@@ -55,5 +55,4 @@ An interactive **Power BI dashboard** designed to provide actionable insights in
 ## 📸 Dashboard Screenshot
 
 *Final Power BI Dashboard View*
-(https://github.com/Lokesh1172004/Global-Sales-Profit-Insights-Dashboard/blob/main/Snapshot%20%20of%20the%20Dashboard.png)
-
+(https://github.com/PrathamPatil17/Global-Sales-Profit-Insights-Dashboard/blob/main/Snapshot%20%20of%20the%20Dashboard.png)
